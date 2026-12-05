@@ -1,1 +1,21 @@
 
+# Data & models
+data/*.csv
+models/*.keras
+models/*.pkl
+outputs/*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+.env
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
